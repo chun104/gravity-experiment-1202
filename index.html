@@ -37,7 +37,20 @@ ul{padding-left:1.2rem;color:var(--muted)}li{margin:.35rem 0}.pending{color:var(
 <article class="card"><div class="num">FIELD NOTE A</div><h3>儀器與現場解說</h3><p>CG-6 儀器放置於戶外測站附近，現場人員進行操作說明並指示地面位置。</p></article>
 <article class="card"><div class="num">FIELD NOTE B</div><h3>測站尺度量測</h3><p>照片可見捲尺沿測站附近地面方向放置。量測起訖點及最終數值尚待原始紀錄確認。</p></article>
 <article class="card"><div class="num">FIELD NOTE C</div><h3>觀測與紀錄表</h3><p>現場可見 CG-6 Autograv、捲尺及紙本觀測紀錄表。螢幕與表格細部數值應以原始紀錄表為準。</p></article>
-</div><p class="pending">※ 原始照片目前尚未作為圖片檔提交至此 Repository。</p></div></section>
+</div>
+<style>
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.photo-card{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.photo-card img{display:block;width:100%;height:300px;object-fit:cover;background:#17263b}
+.photo-card figcaption{padding:12px 16px;color:var(--muted);font-size:.92rem}
+@media(max-width:720px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:auto;max-height:420px;object-fit:contain}}
+</style>
+<div class="photo-grid">
+<figure class="photo-card"><img src="images/IMG_8169.jpeg" alt="重力實驗現場紀錄照片 1" loading="lazy"><figcaption>現場紀錄照片 01</figcaption></figure>
+<figure class="photo-card"><img src="images/IMG_8174.jpeg" alt="重力實驗現場紀錄照片 2" loading="lazy"><figcaption>現場紀錄照片 02</figcaption></figure>
+<figure class="photo-card"><img src="images/IMG_8175.jpeg" alt="重力實驗現場紀錄照片 3" loading="lazy"><figcaption>現場紀錄照片 03</figcaption></figure>
+<figure class="photo-card"><img src="images/IMG_8176.jpeg" alt="重力實驗現場紀錄照片 4" loading="lazy"><figcaption>現場紀錄照片 04</figcaption></figure>
+</div></div></section>
 <section id="data" style="background:#0e1828"><div class="wrap"><div class="tag">04 / DATA & REPORT</div><h2>資料整理與待補項目</h2><div class="steps"><div class="step"><h3>每筆觀測建議記錄</h3><ul><li>日期與時間</li><li>測站編號</li><li>儀器型號與原始重力讀值</li><li>觀測次序／迴圈編號</li><li>現場環境與操作備註</li></ul></div><div class="step"><h3>後續待補資料</h3><ul><li>實習日期與測站名稱／編號</li><li>測站座標與高程（若有）</li><li>捲尺量測項目、起訖點及讀值</li><li>CG-6 每次觀測時間與讀值</li><li>潮汐及儀器漂移改正方法</li><li>原始照片檔案</li></ul></div></div><div class="callout" style="margin-top:20px">資料原則：原始觀測值應完整保留；分析或改正後資料另存新檔。尚未確認的數值標示為「待確認」，不自行推測。</div></div></section>
 </main><footer><div class="wrap">重力實驗 1202 · CG-6 Relative Gravity Survey <span style="float:right"><a href="https://github.com/chun104/gravity-experiment-1202">GitHub ↗</a></span></div></footer>
 </body></html>
